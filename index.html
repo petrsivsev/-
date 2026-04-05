@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TourBerry — Групповые туры</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="nav__inner container">
+      <a href="#" class="nav__logo">
+        <span class="nav__logo-icon">✦</span>
+        TourBerry
+      </a>
+      <nav class="nav__links" aria-label="Основная навигация">
+        <a href="#tours">Туры</a>
+        <a href="#about">О нас</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <a href="#contact" class="btn btn--primary nav__cta">Подобрать тур</a>
+      <button class="nav__burger" aria-label="Меню" id="burger">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <img
+        src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1800&auto=format&fit=crop&q=80"
+        alt="Горный пейзаж"
+        class="hero__img"
+        loading="eager"
+        width="1800" height="1000"
+      />
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="hero__content container">
+      <div class="hero__badge reveal">Лучшее агентство 2024</div>
+      <h1 class="hero__title reveal reveal--delay-1">
+        Путешествуй<br />
+        <em>по-новому</em>
+      </h1>
+      <p class="hero__sub reveal reveal--delay-2">
+        Групповые туры в Турцию, Японию, Корею, Китай и не только.<br />
+        Новые эмоции, новые друзья, незабываемые маршруты.
+      </p>
+      <div class="hero__actions reveal reveal--delay-3">
+        <a href="#tours" class="btn btn--primary btn--lg">Смотреть туры</a>
+        <a href="#about" class="btn btn--ghost btn--lg">Узнать больше</a>
+      </div>
+    </div>
+    <div class="hero__scroll" aria-hidden="true">
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="container">
+      <div class="stats__grid">
+        <div class="stat reveal">
+          <span class="stat__num" data-count="200">0</span><span class="stat__plus">+</span>
+          <p class="stat__label">групповых туров</p>
+        </div>
+        <div class="stat reveal reveal--delay-1">
+          <span class="stat__num" data-count="3500">0</span><span class="stat__plus">+</span>
+          <p class="stat__label">довольных туристов</p>
+        </div>
+        <div class="stat reveal reveal--delay-2">
+          <span class="stat__num" data-count="7">0</span>
+          <p class="stat__label">направлений</p>
+        </div>
+        <div class="stat reveal reveal--delay-3">
+          <span class="stat__num" data-count="6">0</span><span class="stat__plus">+</span>
+          <p class="stat__label">лет опыта</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOURS -->
+  <section class="tours section" id="tours">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">Направления</span>
+        <h2 class="section-title">Популярные туры</h2>
+        <p class="section-sub">Тщательно отобранные маршруты с профессиональными гидами и полным сопровождением</p>
+      </div>
+
+      <div class="tours__grid">
+
+        <article class="tour-card reveal" style="--delay:.05s">
+          <div class="tour-card__img-wrap">
+            <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=600&auto=format&fit=crop&q=75" alt="Турция" loading="lazy" width="600" height="400" />
+            <span class="tour-card__badge">Хит</span>
+          </div>
+          <div class="tour-card__body">
+            <div class="tour-card__meta">
+              <span class="tour-card__dest">🇹🇷 Турция</span>
+              <span class="tour-card__dur">10 дней</span>
+            </div>
+            <h3 class="tour-card__title">Стамбул и Каппадокия</h3>
+            <p class="tour-card__desc">Базары, мечети, воздушные шары над скалами — всё самое яркое в одном туре.</p>
+            <div class="tour-card__footer">
+              <div class="tour-card__price">
+                <span class="tour-card__from">от</span>
+                <strong>$890</strong>
+              </div>
+              <a href="#contact" class="btn btn--primary btn--sm">Записаться</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="tour-card reveal" style="--delay:.1s">
+          <div class="tour-card__img-wrap">
+            <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=600&auto=format&fit=crop&q=75" alt="Япония" loading="lazy" width="600" height="400" />
+            <span class="tour-card__badge tour-card__badge--new">Новый</span>
+          </div>
+          <div class="tour-card__body">
+            <div class="tour-card__meta">
+              <span class="tour-card__dest">🇯🇵 Япония</span>
+              <span class="tour-card__dur">14 дней</span>
+            </div>
+            <h3 class="tour-card__title">Токио — Киото — Осака</h3>
+            <p class="tour-card__desc">Сакура, суши, синкансэн и тихие храмы в бамбуковых рощах.</p>
+            <div class="tour-card__footer">
+              <div class="tour-card__price">
+                <span class="tour-card__from">от</span>
+                <strong>$1 490</strong>
+              </div>
+              <a href="#contact" class="btn btn--primary btn--sm">Записаться</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="tour-card reveal" style="--delay:.15s">
+          <div class="tour-card__img-wrap">
+            <img src="https://images.unsplash.com/photo-1517154421773-0529f29ea451?w=600&auto=format&fit=crop&q=75" alt="Корея" loading="lazy" width="600" height="400" />
+          </div>
+          <div class="tour-card__body">
+            <div class="tour-card__meta">
+              <span class="tour-card__dest">🇰🇷 Корея</span>
+              <span class="tour-card__dur">10 дней</span>
+            </div>
+            <h3 class="tour-card__title">Сеул и Пусан</h3>
+            <p class="tour-card__desc">K-culture, уличная еда, дворцы Чосон и ночной вид с башни Намсан.</p>
+            <div class="tour-card__footer">
+              <div class="tour-card__price">
+                <span class="tour-card__from">от</span>
+                <strong>$1 190</strong>
+              </div>
+              <a href="#contact" class="btn btn--primary btn--sm">Записаться</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="tour-card reveal" style="--delay:.2s">
+          <div class="tour-card__img-wrap">
+            <img src="https://images.unsplash.com/photo-1508804052814-cd3ba865a116?w=600&auto=format&fit=crop&q=75" alt="Китай" loading="lazy" width="600" height="400" />
+          </div>
+          <div class="tour-card__body">
+            <div class="tour-card__meta">
+              <span class="tour-card__dest">🇨🇳 Китай</span>
+              <span class="tour-card__dur">12 дней</span>
+            </div>
+            <h3 class="tour-card__title">Пекин — Шанхай — Сиань</h3>
+            <p class="tour-card__desc">Великая стена, терракотовая армия и мегаполисы будущего.</p>
+            <div class="tour-card__footer">
+              <div class="tour-card__price">
+                <span class="tour-card__from">от</span>
+                <strong>$1 250</strong>
+              </div>
+              <a href="#contact" class="btn btn--primary btn--sm">Записаться</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="tour-card reveal" style="--delay:.25s">
+          <div class="tour-card__img-wrap">
+            <img src="https://images.unsplash.com/photo-1565008576549-57569a49371d?w=600&auto=format&fit=crop&q=75" alt="Грузия" loading="lazy" width="600" height="400" />
+          </div>
+          <div class="tour-card__body">
+            <div class="tour-card__meta">
+              <span class="tour-card__dest">🇬🇪 Грузия</span>
+              <span class="tour-card__dur">8 дней</span>
+            </div>
+            <h3 class="tour-card__title">Тбилиси и Казбеги</h3>
+            <p class="tour-card__desc">Горы, вино, хинкали и тёплое гостеприимство Кавказа.</p>
+            <div class="tour-card__footer">
+              <div class="tour-card__price">
+                <span class="tour-card__from">от</span>
+                <strong>$590</strong>
+              </div>
+              <a href="#contact" class="btn btn--primary btn--sm">Записаться</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="tour-card reveal" style="--delay:.3s">
+          <div class="tour-card__img-wrap">
+            <img src="https://images.unsplash.com/photo-1596796761245-3c8a45e5e7e6?w=600&auto=format&fit=crop&q=75" alt="Узбекистан" loading="lazy" width="600" height="400" />
+          </div>
+          <div class="tour-card__body">
+            <div class="tour-card__meta">
+              <span class="tour-card__dest">🇺🇿 Узбекистан</span>
+              <span class="tour-card__dur">9 дней</span>
+            </div>
+            <h3 class="tour-card__title">Самарканд — Бухара — Хива</h3>
+            <p class="tour-card__desc">Шёлковый путь, мозаичные купола и восточные базары.</p>
+            <div class="tour-card__footer">
+              <div class="tour-card__price">
+                <span class="tour-card__from">от</span>
+                <strong>$650</strong>
+              </div>
+              <a href="#contact" class="btn btn--primary btn--sm">Записаться</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__visual reveal">
+          <div class="about__img-main">
+            <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=700&auto=format&fit=crop&q=75" alt="Группа туристов" loading="lazy" width="700" height="500" />
+          </div>
+          <div class="about__img-float">
+            <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=400&auto=format&fit=crop&q=75" alt="Путешественники" loading="lazy" width="400" height="300" />
+          </div>
+          <div class="about__exp-badge">
+            <strong>6</strong>
+            <span>лет<br/>в туризме</span>
+          </div>
+        </div>
+        <div class="about__text">
+          <span class="section-tag reveal">О нас</span>
+          <h2 class="section-title reveal reveal--delay-1">Мы создаём<br /><em>истории, а не маршруты</em></h2>
+          <p class="about__desc reveal reveal--delay-2">
+            С 2018 года TourBerry организует групповые туры, где каждый чувствует себя частью команды. Мы берём на себя всё: перелёты, отели, питание, гидов — вам остаётся только наслаждаться.
+          </p>
+          <ul class="about__features reveal reveal--delay-3">
+            <li>
+              <div class="feature-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              </div>
+              <div>
+                <strong>Всё включено</strong>
+                <p>Перелёт, отель, питание, экскурсии и русскоязычный гид</p>
+              </div>
+            </li>
+            <li>
+              <div class="feature-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <div>
+                <strong>Малые группы</strong>
+                <p>До 20 человек — личный подход и атмосфера путешествия</p>
+              </div>
+            </li>
+            <li>
+              <div class="feature-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+              </div>
+              <div>
+                <strong>Поддержка 24/7</strong>
+                <p>Менеджер на связи на протяжении всего путешествия</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="reviews section" id="reviews">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">Отзывы</span>
+        <h2 class="section-title">Что говорят<br /><em>наши туристы</em></h2>
+      </div>
+      <div class="reviews__grid">
+
+        <article class="review-card reveal" style="--delay:.05s">
+          <div class="review-card__stars" aria-label="Оценка 5 из 5">★★★★★</div>
+          <blockquote class="review-card__text">
+            «Тур в Японию превзошёл все ожидания. Гид знал всё и вся, группа подобралась отличная. Уже записалась на Корею!»
+          </blockquote>
+          <div class="review-card__author">
+            <img src="https://i.pravatar.cc/48?img=47" alt="Анна К." loading="lazy" width="48" height="48" />
+            <div>
+              <strong>Анна К.</strong>
+              <span>Тур в Японию, 2024</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card reveal" style="--delay:.1s">
+          <div class="review-card__stars" aria-label="Оценка 5 из 5">★★★★★</div>
+          <blockquote class="review-card__text">
+            «Организация на высшем уровне. Ни одного лишнего часа простоя — всё чётко, красиво и с душой. Турция — огонь!»
+          </blockquote>
+          <div class="review-card__author">
+            <img src="https://i.pravatar.cc/48?img=12" alt="Дмитрий В." loading="lazy" width="48" height="48" />
+            <div>
+              <strong>Дмитрий В.</strong>
+              <span>Тур в Турцию, 2024</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card reveal" style="--delay:.15s">
+          <div class="review-card__stars" aria-label="Оценка 5 из 5">★★★★★</div>
+          <blockquote class="review-card__text">
+            «Грузия с TourBerry — лучшее, что я делала в этом году. Цены честные, без скрытых доплат. Обязательно вернусь!»
+          </blockquote>
+          <div class="review-card__author">
+            <img src="https://i.pravatar.cc/48?img=33" alt="Марина Л." loading="lazy" width="48" height="48" />
+            <div>
+              <strong>Марина Л.</strong>
+              <span>Тур в Грузию, 2023</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="cta-banner__bg">
+      <img src="https://images.unsplash.com/photo-1503220317375-aaad61436b1b?w=1600&auto=format&fit=crop&q=70" alt="Путешествие" loading="lazy" width="1600" height="700" />
+      <div class="cta-banner__overlay"></div>
+    </div>
+    <div class="container cta-banner__content">
+      <h2 class="cta-banner__title reveal">Готов к следующему<br /><em>приключению?</em></h2>
+      <p class="cta-banner__sub reveal reveal--delay-1">Оставь заявку — мы подберём тур под твои даты и бюджет</p>
+      <a href="#contact" class="btn btn--primary btn--lg reveal reveal--delay-2">Подобрать тур бесплатно</a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact__grid">
+        <div class="contact__info reveal">
+          <span class="section-tag">Контакты</span>
+          <h2 class="section-title">Свяжитесь<br /><em>с нами</em></h2>
+          <p class="contact__desc">Оставьте заявку и наш менеджер свяжется с вами в течение 30 минут</p>
+          <div class="contact__details">
+            <a href="tel:+996700000000" class="contact__item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.5a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.64 2.86h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.5a16 16 0 0 0 6 6l.97-.97a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 18a2 2 0 0 0 .27-1.08z"/></svg>
+              +996 700 000 000
+            </a>
+            <a href="https://t.me/tourberry" class="contact__item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              @tourberry
+            </a>
+            <span class="contact__item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              Пн–Сб: 9:00 — 20:00
+            </span>
+          </div>
+        </div>
+        <form class="contact__form reveal reveal--delay-1" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Ваше имя <span aria-hidden="true">*</span></label>
+            <input type="text" id="name" name="name" placeholder="Иван Иванов" required autocomplete="name" />
+          </div>
+          <div class="form-group">
+            <label for="phone">Телефон <span aria-hidden="true">*</span></label>
+            <input type="tel" id="phone" name="phone" placeholder="+996 700 000 000" required autocomplete="tel" />
+          </div>
+          <div class="form-group">
+            <label for="destination">Направление</label>
+            <select id="destination" name="destination">
+              <option value="">— выберите страну —</option>
+              <option>Турция</option>
+              <option>Япония</option>
+              <option>Корея</option>
+              <option>Китай</option>
+              <option>Грузия</option>
+              <option>Узбекистан</option>
+              <option>Казахстан</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Комментарий</label>
+            <textarea id="message" name="message" rows="3" placeholder="Желаемые даты, количество человек..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+            <span class="btn__text">Отправить заявку</span>
+            <span class="btn__loader" aria-hidden="true"></span>
+          </button>
+          <p class="form__note">Нажимая кнопку, вы соглашаетесь с <a href="#">политикой конфиденциальности</a></p>
+          <div class="form__success" id="formSuccess" role="alert" aria-live="polite" hidden>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            Заявка отправлена! Свяжемся в ближайшее время.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#" class="nav__logo">
+            <span class="nav__logo-icon">✦</span>
+            TourBerry
+          </a>
+          <p>Групповые туры с 2018 года. Организуем путешествия, которые остаются в памяти навсегда.</p>
+        </div>
+        <div class="footer__links">
+          <h4>Направления</h4>
+          <ul>
+            <li><a href="#tours">Турция</a></li>
+            <li><a href="#tours">Япония</a></li>
+            <li><a href="#tours">Корея</a></li>
+            <li><a href="#tours">Китай</a></li>
+            <li><a href="#tours">Грузия</a></li>
+          </ul>
+        </div>
+        <div class="footer__links">
+          <h4>Компания</h4>
+          <ul>
+            <li><a href="#about">О нас</a></li>
+            <li><a href="#reviews">Отзывы</a></li>
+            <li><a href="#contact">Контакты</a></li>
+            <li><a href="#">Договор</a></li>
+            <li><a href="#">Конфиденциальность</a></li>
+          </ul>
+        </div>
+        <div class="footer__social">
+          <h4>Мы в соцсетях</h4>
+          <div class="footer__social-links">
+            <a href="#" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" aria-label="Telegram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </a>
+            <a href="#" aria-label="YouTube">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.95C18.88 4 12 4 12 4s-6.88 0-8.59.47A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20.07 12 20.07 12 20.07s6.88 0 8.59-.47a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2024 TourBerry Agency. Все права защищены.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

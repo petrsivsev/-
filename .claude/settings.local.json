@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx skills:*)",
+      "WebFetch(domain:tourberry.agency)",
+      "Bash(python \"C:/Users/Petr/.claude/skills/ui-ux-pro-max/scripts/search.py\" \"travel agency group tours luxury modern warm\" --design-system -p \"TourBerry\" -f markdown)",
+      "Bash(dir \"C:\\\\Users\\\\Petr\\\\.claude\\\\skills\\\\ui-ux-pro-max\\\\scripts\")",
+      "Skill(update-config)",
+      "Skill(update-config:*)",
+      "Bash(claude mcp:*)"
+    ]
+  }
+}
